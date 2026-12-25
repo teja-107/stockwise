@@ -1,7 +1,19 @@
-__pycache__/
-*.pyc
+# Python
 .venv/
-venv/
-.env
-*.db
+__pycache__/
+*.py[cod]
 .pytest_cache/
+
+# Database
+*.db
+
+# Node
+node_modules/
+dist/
+
+# Environment files
+.env
+.env.*
+!.env.example
+.vite/
+frontend/.vite/
