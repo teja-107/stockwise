@@ -54,17 +54,18 @@ I also wrote a concurrency test that sends 12 simultaneous order confirmations w
 ![Dashboard](dashboard.png)
 
 ### Products and Warehouses
-![Products](screenshots/products.png)
+![Products](products.png)    ![Warehouses](warehouse.png)
 
 ### Purchase and Sales Orders
-![Orders](screenshots/orders.png)
+![Purchase Orders](purchase_orders.png)   ![Sales Orders](sales_orders.png)
 
 ### Stock Ledger
-![Stock Ledger](screenshots/stock-ledger.png)
+![Stock Ledger](stock_ledger.png)
+
 
 ### API Documentation
-![API Documentation](screenshots/api-docs-1.png)
-![API Documentation](screenshots/api-docs-2.png)
+![API Documentation - Part 1](api-docs-1.png)
+![API Documentation - Part 2](api-docs-2.png)
 
 ## Running Locally
 
