@@ -51,7 +51,7 @@ I also wrote a concurrency test that sends 12 simultaneous order confirmations w
 ## Screenshots
 
 ### Dashboard
-![StockWise Dashboard](screenshots/dashboard.png)
+![Dashboard](dashboard.png)
 
 ### Products and Warehouses
 ![Products](screenshots/products.png)
